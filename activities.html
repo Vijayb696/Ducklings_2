@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activities & Programs | Ducklings Preschool</title>
+  <meta name="description" content="Explore our rich play-based toddler programs including Early Literacy, Arts & Crafts, STEM explorations, and outdoor play. Review our healthy daily schedule layout.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- --- HEADER NAVIGATION --- -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="logoLink">
+        <div class="logo-icon">🦆</div>
+        <div class="logo-text">duck<span>lings</span></div>
+      </a>
+      
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link" id="navHome">Home</a></li>
+          <li><a href="about.html" class="nav-link" id="navAbout">About</a></li>
+          <li><a href="activities.html" class="nav-link active" id="navActivities">Activities</a></li>
+          <li><a href="school.html" class="nav-link" id="navSchool">School</a></li>
+          <li><a href="contact.html" class="nav-link" id="navContact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- --- INNER HERO SECTION --- -->
+  <section class="inner-hero" id="activities-hero">
+    <div class="cloud-decoration cloud-1" style="background: rgba(255, 255, 255, 0.5);"></div>
+    <div class="cloud-decoration cloud-2" style="background: rgba(255, 255, 255, 0.5);"></div>
+    <div class="container">
+      <span class="badge badge-sky">Creative Play Modules</span>
+      <h1>Curiosity in Action <span>Every Day</span></h1>
+      <p>Our days are full of creative building, sensory tests, and active garden trails designed to teach essential coordination and build joyful childhood memories.</p>
+    </div>
+    
+    <!-- Organic bottom wave divider -->
+    <div class="wave-divider wave-bottom">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path d="M0,32L80,37.3C160,43,320,53,480,53C640,53,800,43,960,37.3C1120,32,1280,32,1360,32L1440,32L1440,60L1360,60C1280,60,1120,60,960,60C800,60,640,60,480,60C320,60,160,60,80,60L0,60Z"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- --- PROGRAM INTERACTIVE MODULES --- -->
+  <section class="section-padding" id="programs-grid">
+    <div class="container">
+      <div class="benefits-intro fade-in">
+        <span class="badge badge-gold">Specialized Programs</span>
+        <h2>Learn Through Exploration</h2>
+        <p>Click on any program card below to see custom schedules, learning objectives, and details of what kids experience.</p>
+      </div>
+
+      <div class="grid-2" style="gap: 30px;">
+        <!-- Program 1 -->
+        <div class="card card-sky activity-card fade-in" data-activity="literacy" id="programLiteracy">
+          <div class="activity-card-header">
+            <!-- Simulated playroom / literacy space -->
+            <img src="assets/images/playroom.png" alt="Ducklings early literacy reading classroom corner">
+          </div>
+          <span class="badge badge-sky">Language Arts</span>
+          <h3>Early Literacy & Phonics</h3>
+          <p>Building letter sound associations, interactive stories, and early verbal confidence through storytelling circles.</p>
+          <div class="learn-more">Click to Explore Details <span>➔</span></div>
+        </div>
+
+        <!-- Program 2 -->
+        <div class="card card-coral activity-card fade-in" data-activity="arts" id="programArts">
+          <div class="activity-card-header">
+            <img src="assets/images/arts_crafts.png" alt="Ducklings creative arts and crafts studio space">
+          </div>
+          <span class="badge badge-coral">Visual Expression</span>
+          <h3>Creative Arts & Crafts</h3>
+          <p>Clay sculpting, tactile paint exploration, and collaborative paper collages designed to refine small hand motors.</p>
+          <div class="learn-more">Click to Explore Details <span>➔</span></div>
+        </div>
+
+        <!-- Program 3 -->
+        <div class="card card-gold activity-card fade-in" data-activity="stem" id="programStem">
+          <div class="activity-card-header">
+            <img src="assets/images/hero_home.png" alt="Ducklings math and science patterns learning zone">
+          </div>
+          <span class="badge badge-gold">Cognitive Development</span>
+          <h3>STEM & Sensory Explorations</h3>
+          <p>Hands-on tests studying magnet force, plant growth tracking, and pattern identification with wooden shapes.</p>
+          <div class="learn-more">Click to Explore Details <span>➔</span></div>
+        </div>
+
+        <!-- Program 4 -->
+        <div class="card card-meadow activity-card fade-in" data-activity="outdoors" id="programOutdoors">
+          <div class="activity-card-header">
+            <img src="assets/images/kids_garden.png" alt="Ducklings organic learning sensory garden">
+          </div>
+          <span class="badge badge-meadow">Physical Health</span>
+          <h3>Active Outdoors & Gardening</h3>
+          <p>Custom kids obstacle courses, mini vegetable farming, and physical climbing paths for sensory motor health.</p>
+          <div class="learn-more">Click to Explore Details <span>➔</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- DAILY SCHEDULE TIMELINE --- -->
+  <section class="section-padding routine-section" id="routine">
+    <!-- Wave top divider -->
+    <div class="wave-divider wave-top">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none" style="transform: rotate(180deg); fill: var(--cream-bg);">
+        <path d="M0,32L80,37.3C160,43,320,53,480,53C640,53,800,43,960,37.3C1120,32,1280,32,1360,32L1440,32L1440,60L1360,60C1280,60,1120,60,960,60C800,60,640,60,480,60C320,60,160,60,80,60L0,60Z"></path>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="benefits-intro fade-in">
+        <span class="badge badge-coral" style="background-color: var(--white);">A Child's Day</span>
+        <h2 style="color: var(--indigo-dark);">A Balanced Daily Schedule</h2>
+        <p style="color: var(--indigo-dark); opacity: 0.85;">We combine highly active physical outdoors play with quiet indoor story-reading circles to prevent child sensory fatigue.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Item 1 -->
+        <div class="timeline-item timeline-left fade-in">
+          <div class="timeline-time">08:30 AM</div>
+          <div class="timeline-content">
+            <h4>Soft Arrival & Warm-up Play</h4>
+            <p>Children arrive, place bags in custom lockers, and choose independent soft puzzles or quiet drawing books.</p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="timeline-item timeline-right fade-in">
+          <div class="timeline-time">09:30 AM</div>
+          <div class="timeline-content">
+            <h4>Circle Time & Language Circle</h4>
+            <p>Group singing, weather observations, and sensory phonics storytelling to expand vocabulary and early literacy skills.</p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="timeline-item timeline-left fade-in">
+          <div class="timeline-time">10:30 AM</div>
+          <div class="timeline-content">
+            <h4>Healthy Snacks & Outdoor Play</h4>
+            <p>A fresh, organic fruit break followed by active climbing, mini gardening tasks, or outdoor coordination games.</p>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="timeline-item timeline-right fade-in">
+          <div class="timeline-time">11:30 AM</div>
+          <div class="timeline-content">
+            <h4>STEM Lab & Creative Art Workshop</h4>
+            <p>Splitting into small groups for sensory paint crafts, block balancing structures, or simple eco-experiments.</p>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="timeline-item timeline-left fade-in">
+          <div class="timeline-time">12:30 PM</div>
+          <div class="timeline-content">
+            <h4>Healthy Lunch & Quiet Nap Slumber</h4>
+            <p>Warm balanced lunch followed by soft nursery music in our cozy quiet sensory zones for restoring child energy.</p>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="timeline-item timeline-right fade-in">
+          <div class="timeline-time">02:30 PM</div>
+          <div class="timeline-content">
+            <h4>Closing Circle & Dismissal Preparation</h4>
+            <p>Recapping the day's creations, packing school bags independently, and preparing warm greetings for pickup.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- FOOTER --- -->
+  <footer class="footer" id="footer">
+    <div class="container footer-grid">
+      <!-- Footer Brand Column -->
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-icon" style="background: var(--coral)">🦆</div>
+          <div class="logo-text" style="color: var(--white);">duck<span>lings</span></div>
+        </a>
+        <p>A beautiful early learning sanctuary sparking child creativity and intelligence through warm play-based curriculum.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social-btn" aria-label="Facebook">F</a>
+          <a href="#" class="footer-social-btn" aria-label="Instagram">I</a>
+          <a href="#" class="footer-social-btn" aria-label="YouTube">Y</a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h4 class="footer-title">Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="activities.html">Activities & Programs</a></li>
+          <li><a href="school.html">Our School & Campus</a></li>
+          <li><a href="contact.html">Admissions Inquiry</a></li>
+        </ul>
+      </div>
+
+      <!-- Programs -->
+      <div>
+        <h4 class="footer-title">Programs</h4>
+        <ul class="footer-links">
+          <li><a href="activities.html">Early Literacy</a></li>
+          <li><a href="activities.html">Creative Arts & Crafts</a></li>
+          <li><a href="activities.html">Sensory Science STEM</a></li>
+          <li><a href="activities.html">Active Outdoors</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h4 class="footer-title">Get in Touch</h4>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon">📍</div>
+          <p>128 Maplewood Avenue, Sunnyvale, CA 94087</p>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon">📞</div>
+          <p>+1 (555) 345-9821</p>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon">✉️</div>
+          <p>hello@ducklingsplayhouse.com</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Copyright -->
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Ducklings Preschool. All rights reserved.</p>
+      <p style="font-size: 0.85rem;">Designed with love for little explorers.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

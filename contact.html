@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Admissions | Ducklings Preschool</title>
+  <meta name="description" content="Get in touch with Ducklings Preschool. Submit your admission inquiry, view school phone lines, operating hours, and take a tour of our Sunnyvale campus.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- --- HEADER NAVIGATION --- -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="logoLink">
+        <div class="logo-icon">🦆</div>
+        <div class="logo-text">duck<span>lings</span></div>
+      </a>
+      
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link" id="navHome">Home</a></li>
+          <li><a href="about.html" class="nav-link" id="navAbout">About</a></li>
+          <li><a href="activities.html" class="nav-link" id="navActivities">Activities</a></li>
+          <li><a href="school.html" class="nav-link" id="navSchool">School</a></li>
+          <li><a href="contact.html" class="nav-link active" id="navContact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- --- INNER HERO SECTION --- -->
+  <section class="inner-hero" id="contact-hero">
+    <div class="cloud-decoration cloud-1" style="width: 280px; height: 100px; left: -2%; top: 5%;"></div>
+    <div class="cloud-decoration cloud-2" style="width: 220px; height: 80px; right: -3%; bottom: 15%;"></div>
+    <div class="container">
+      <span class="badge badge-coral">Connect With Us</span>
+      <h1>Start Your Child's <span>Journey Today</span></h1>
+      <p>Whether you want to schedule a physical tour, discuss child developmental needs, or inquire about open slots—our doors are always open.</p>
+    </div>
+    
+    <!-- Organic bottom wave divider -->
+    <div class="wave-divider wave-bottom">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path d="M0,32L80,37.3C160,43,320,53,480,53C640,53,800,43,960,37.3C1120,32,1280,32,1360,32L1440,32L1440,60L1360,60C1280,60,1120,60,960,60C800,60,640,60,480,60C320,60,160,60,80,60L0,60Z"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- --- CONTACT DETAILS & ENQUIRY FORM --- -->
+  <section class="section-padding" id="contact-details">
+    <div class="container contact-grid">
+      
+      <!-- Contact Information Card -->
+      <div class="card card-sky contact-info-card fade-in">
+        <span class="badge badge-sky">School Contacts</span>
+        <h3 style="margin-bottom: 25px;">Ducklings Office</h3>
+        
+        <!-- Address -->
+        <div class="contact-method">
+          <div class="contact-method-icon">📍</div>
+          <div class="contact-method-text">
+            <h4>School Location</h4>
+            <p>128 Maplewood Avenue,<br>Sunnyvale, CA 94087</p>
+          </div>
+        </div>
+
+        <!-- Phone/Email -->
+        <div class="contact-method">
+          <div class="contact-method-icon">📞</div>
+          <div class="contact-method-text">
+            <h4>Contact Info</h4>
+            <p>Phone: +1 (555) 345-9821<br>Email: hello@ducklingsplayhouse.com</p>
+          </div>
+        </div>
+
+        <!-- Operating Hours -->
+        <div class="contact-method">
+          <div class="contact-method-icon">⏰</div>
+          <div class="contact-method-text">
+            <h4>Hours of Discovery</h4>
+            <p>Mon - Fri: 08:30 AM - 03:00 PM<br>Daycare Extended: 07:30 AM - 05:30 PM</p>
+          </div>
+        </div>
+
+        <!-- Gorgeous Stylized HSL Map Card Placeholder -->
+        <div class="map-card" aria-label="School campus map placeholder">
+          <div class="map-accent-blob map-blob-1"></div>
+          <div class="map-accent-blob map-blob-2"></div>
+          <div class="map-marker">
+            <span>📍</span> Ducklings Playhouse
+          </div>
+        </div>
+      </div>
+
+      <!-- Admission Inquiry Form Card -->
+      <div class="card enquiry-form-card fade-in" style="background: var(--white);">
+        <span class="badge badge-coral">Enrollment Inquiry</span>
+        <h3 class="form-title">Online Inquiry Form</h3>
+        <p style="margin-bottom: 30px; font-size: 0.95rem;">Please share parent and child information below. Our admissions coordinator will reach out to schedule your campus visit.</p>
+
+        <form id="enquiryForm" novalidate>
+          <div class="form-grid">
+            <!-- Parent Name -->
+            <div class="form-group">
+              <label for="parentName" class="form-label">Parent's Full Name *</label>
+              <input type="text" id="parentName" class="form-control" placeholder="Sarah Higgins" required>
+            </div>
+
+            <!-- Parent Email -->
+            <div class="form-group">
+              <label for="parentEmail" class="form-label">Email Address *</label>
+              <input type="email" id="parentEmail" class="form-control" placeholder="sarah@example.com" required>
+            </div>
+
+            <!-- Child's Age select -->
+            <div class="form-group">
+              <label for="childAge" class="form-label">Child's Age *</label>
+              <select id="childAge" class="form-control" required>
+                <option value="" disabled selected>Select age group</option>
+                <option value="2">2 Years Old (Seedlings)</option>
+                <option value="3">3 Years Old (Sproutlings)</option>
+                <option value="4">4-5 Years Old (Pre-K)</option>
+              </select>
+            </div>
+
+            <!-- Program selection select -->
+            <div class="form-group">
+              <label for="batchChoice" class="form-label">Preferred Batch *</label>
+              <select id="batchChoice" class="form-control" required>
+                <option value="" disabled selected>Select batch hours</option>
+                <option value="half">Half-Day (08:30 AM - 12:30 PM)</option>
+                <option value="full">Full-Day (08:30 AM - 03:00 PM)</option>
+                <option value="extended">Extended Care (07:30 AM - 05:30 PM)</option>
+              </select>
+            </div>
+
+            <!-- Extra Details -->
+            <div class="form-group full-width">
+              <label for="messageText" class="form-label">Tell Us About Your Child (Inclinations, allergies, or questions)</label>
+              <textarea id="messageText" class="form-control" placeholder="Let us know what your child enjoys doing (painting, outdoor games, music) or any special requirements..."></textarea>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-coral" id="submitInquiryBtn">Submit Inquiry ➔</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- --- FOOTER --- -->
+  <footer class="footer" id="footer">
+    <div class="container footer-grid">
+      <!-- Footer Brand Column -->
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-icon" style="background: var(--coral)">🦆</div>
+          <div class="logo-text" style="color: var(--white);">duck<span>lings</span></div>
+        </a>
+        <p>A beautiful early learning sanctuary sparking child creativity and intelligence through warm play-based curriculum.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social-btn" aria-label="Facebook">F</a>
+          <a href="#" class="footer-social-btn" aria-label="Instagram">I</a>
+          <a href="#" class="footer-social-btn" aria-label="YouTube">Y</a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h4 class="footer-title">Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="activities.html">Activities & Programs</a></li>
+          <li><a href="school.html">Our School & Campus</a></li>
+          <li><a href="contact.html">Admissions Inquiry</a></li>
+        </ul>
+      </div>
+
+      <!-- Programs -->
+      <div>
+        <h4 class="footer-title">Programs</h4>
+        <ul class="footer-links">
+          <li><a href="activities.html">Early Literacy</a></li>
+          <li><a href="activities.html">Creative Arts & Crafts</a></li>
+          <li><a href="activities.html">Sensory Science STEM</a></li>
+          <li><a href="activities.html">Active Outdoors</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h4 class="footer-title">Get in Touch</h4>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon">📍</div>
+          <p>128 Maplewood Avenue, Sunnyvale, CA 94087</p>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon">📞</div>
+          <p>+1 (555) 345-9821</p>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon">✉️</div>
+          <p>hello@ducklingsplayhouse.com</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Copyright -->
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Ducklings Preschool. All rights reserved.</p>
+      <p style="font-size: 0.85rem;">Designed with love for little explorers.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
